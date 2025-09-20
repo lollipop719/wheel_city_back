@@ -1,0 +1,22 @@
+{
+  "total_samples": 50,
+  "train_samples": 35,
+  "val_samples": 10,
+  "test_samples": 5,
+  "class_distribution": {
+    "threshold": {
+      "none": 24,
+      "low": 15,
+      "high": 11
+    },
+    "entrance": {
+      "flat": 21,
+      "ramp": 18,
+      "stairs": 11
+    },
+    "door": {
+      "manual": 21,
+      "automatic": 29
+    }
+  }
+}

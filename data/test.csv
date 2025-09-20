@@ -1,0 +1,6 @@
+file,threshold,entrance,door,description
+sample_023_high_stairs_auto.jpg,2,2,1,high_stairs_auto
+sample_040_high_stairs_manual.jpg,2,2,0,high_stairs_manual
+sample_029_flat_auto.jpg,0,0,1,flat_auto
+sample_017_low_ramp_auto.jpg,1,1,1,low_ramp_auto
+sample_024_high_stairs_manual.jpg,2,2,0,high_stairs_manual

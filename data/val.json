@@ -1,0 +1,72 @@
+[
+  {
+    "file": "sample_015_low_ramp_auto.jpg",
+    "threshold": 1,
+    "entrance": 1,
+    "door": 1,
+    "description": "low_ramp_auto"
+  },
+  {
+    "file": "sample_034_high_stairs_manual.jpg",
+    "threshold": 2,
+    "entrance": 2,
+    "door": 0,
+    "description": "high_stairs_manual"
+  },
+  {
+    "file": "sample_044_flat_manual.jpg",
+    "threshold": 0,
+    "entrance": 0,
+    "door": 0,
+    "description": "flat_manual"
+  },
+  {
+    "file": "sample_038_flat_ramp_manual.jpg",
+    "threshold": 0,
+    "entrance": 1,
+    "door": 0,
+    "description": "flat_ramp_manual"
+  },
+  {
+    "file": "sample_004_low_ramp_auto.jpg",
+    "threshold": 1,
+    "entrance": 1,
+    "door": 1,
+    "description": "low_ramp_auto"
+  },
+  {
+    "file": "sample_048_low_ramp_auto.jpg",
+    "threshold": 1,
+    "entrance": 1,
+    "door": 1,
+    "description": "low_ramp_auto"
+  },
+  {
+    "file": "sample_013_low_ramp_auto.jpg",
+    "threshold": 1,
+    "entrance": 1,
+    "door": 1,
+    "description": "low_ramp_auto"
+  },
+  {
+    "file": "sample_022_flat_ramp_manual.jpg",
+    "threshold": 0,
+    "entrance": 1,
+    "door": 0,
+    "description": "flat_ramp_manual"
+  },
+  {
+    "file": "sample_045_low_ramp_auto.jpg",
+    "threshold": 1,
+    "entrance": 1,
+    "door": 1,
+    "description": "low_ramp_auto"
+  },
+  {
+    "file": "sample_010_flat_manual.jpg",
+    "threshold": 0,
+    "entrance": 0,
+    "door": 0,
+    "description": "flat_manual"
+  }
+]

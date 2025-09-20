@@ -1,0 +1,37 @@
+[
+  {
+    "file": "sample_023_high_stairs_auto.jpg",
+    "threshold": 2,
+    "entrance": 2,
+    "door": 1,
+    "description": "high_stairs_auto"
+  },
+  {
+    "file": "sample_040_high_stairs_manual.jpg",
+    "threshold": 2,
+    "entrance": 2,
+    "door": 0,
+    "description": "high_stairs_manual"
+  },
+  {
+    "file": "sample_029_flat_auto.jpg",
+    "threshold": 0,
+    "entrance": 0,
+    "door": 1,
+    "description": "flat_auto"
+  },
+  {
+    "file": "sample_017_low_ramp_auto.jpg",
+    "threshold": 1,
+    "entrance": 1,
+    "door": 1,
+    "description": "low_ramp_auto"
+  },
+  {
+    "file": "sample_024_high_stairs_manual.jpg",
+    "threshold": 2,
+    "entrance": 2,
+    "door": 0,
+    "description": "high_stairs_manual"
+  }
+]

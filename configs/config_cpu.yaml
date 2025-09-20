@@ -1,0 +1,79 @@
+# CPU-Optimized Configuration for Wheelchair Accessibility Detection
+
+# Data Configuration
+data:
+  train_csv: "data/train.csv"
+  val_csv: "data/val.csv"
+  test_csv: "data/test.csv"
+  img_dir: "data/images"
+  image_size: 224
+  batch_size: 8          # Reduced for CPU
+  num_workers: 2         # Reduced for CPU
+  pin_memory: false      # Disabled for CPU
+
+# Model Configuration
+model:
+  base_model: "resnet18"  # Smaller model for CPU
+  num_threshold_classes: 3
+  num_entrance_classes: 3
+  num_door_classes: 2
+  dropout_rate: 0.5
+  pretrained: true
+
+# Training Configuration
+training:
+  num_epochs: 20         # Reduced for testing
+  learning_rate: 0.001
+  weight_decay: 1e-4
+  optimizer: "adam"
+  scheduler: "cosine"
+  scheduler_params:
+    cosine:
+      T_max: 20          # Match num_epochs
+    step:
+      step_size: 10
+      gamma: 0.1
+    plateau:
+      patience: 5
+      factor: 0.5
+
+# Loss Configuration
+loss:
+  threshold_weight: 1.0
+  entrance_weight: 1.0
+  door_weight: 1.0
+  use_focal_loss: false
+  focal_alpha: 1.0
+  focal_gamma: 2.0
+
+# Data Augmentation (reduced for CPU)
+augmentation:
+  horizontal_flip: 0.5
+  random_rotate90: 0.2   # Reduced
+  brightness_contrast:
+    brightness_limit: 0.1  # Reduced
+    contrast_limit: 0.1    # Reduced
+    p: 0.3                 # Reduced
+  hue_saturation:
+    hue_shift_limit: 10    # Reduced
+    sat_shift_limit: 15    # Reduced
+    val_shift_limit: 10    # Reduced
+    p: 0.3                 # Reduced
+  gauss_noise:
+    var_limit: [5.0, 25.0]  # Reduced
+    p: 0.2                   # Reduced
+
+# Paths
+paths:
+  save_dir: "models"
+  log_dir: "logs"
+  results_dir: "results"
+
+# Device
+device: "cpu"             # Force CPU usage
+
+# Logging
+logging:
+  log_interval: 5         # More frequent logging
+  save_interval: 5        # More frequent saves
+  tensorboard: true

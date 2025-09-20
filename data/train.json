@@ -1,0 +1,247 @@
+[
+  {
+    "file": "sample_000_flat_auto.jpg",
+    "threshold": 0,
+    "entrance": 0,
+    "door": 1,
+    "description": "flat_auto"
+  },
+  {
+    "file": "sample_005_low_ramp_manual.jpg",
+    "threshold": 1,
+    "entrance": 1,
+    "door": 0,
+    "description": "low_ramp_manual"
+  },
+  {
+    "file": "sample_014_flat_manual.jpg",
+    "threshold": 0,
+    "entrance": 0,
+    "door": 0,
+    "description": "flat_manual"
+  },
+  {
+    "file": "sample_018_low_flat_auto.jpg",
+    "threshold": 1,
+    "entrance": 0,
+    "door": 1,
+    "description": "low_flat_auto"
+  },
+  {
+    "file": "sample_009_flat_manual.jpg",
+    "threshold": 0,
+    "entrance": 0,
+    "door": 0,
+    "description": "flat_manual"
+  },
+  {
+    "file": "sample_011_flat_auto.jpg",
+    "threshold": 0,
+    "entrance": 0,
+    "door": 1,
+    "description": "flat_auto"
+  },
+  {
+    "file": "sample_025_low_ramp_manual.jpg",
+    "threshold": 1,
+    "entrance": 1,
+    "door": 0,
+    "description": "low_ramp_manual"
+  },
+  {
+    "file": "sample_039_flat_auto.jpg",
+    "threshold": 0,
+    "entrance": 0,
+    "door": 1,
+    "description": "flat_auto"
+  },
+  {
+    "file": "sample_027_high_stairs_auto.jpg",
+    "threshold": 2,
+    "entrance": 2,
+    "door": 1,
+    "description": "high_stairs_auto"
+  },
+  {
+    "file": "sample_019_high_stairs_manual.jpg",
+    "threshold": 2,
+    "entrance": 2,
+    "door": 0,
+    "description": "high_stairs_manual"
+  },
+  {
+    "file": "sample_041_high_stairs_auto.jpg",
+    "threshold": 2,
+    "entrance": 2,
+    "door": 1,
+    "description": "high_stairs_auto"
+  },
+  {
+    "file": "sample_016_flat_ramp_manual.jpg",
+    "threshold": 0,
+    "entrance": 1,
+    "door": 0,
+    "description": "flat_ramp_manual"
+  },
+  {
+    "file": "sample_028_flat_auto.jpg",
+    "threshold": 0,
+    "entrance": 0,
+    "door": 1,
+    "description": "flat_auto"
+  },
+  {
+    "file": "sample_035_flat_manual.jpg",
+    "threshold": 0,
+    "entrance": 0,
+    "door": 0,
+    "description": "flat_manual"
+  },
+  {
+    "file": "sample_003_low_ramp_auto.jpg",
+    "threshold": 1,
+    "entrance": 1,
+    "door": 1,
+    "description": "low_ramp_auto"
+  },
+  {
+    "file": "sample_030_flat_ramp_manual.jpg",
+    "threshold": 0,
+    "entrance": 1,
+    "door": 0,
+    "description": "flat_ramp_manual"
+  },
+  {
+    "file": "sample_006_flat_auto.jpg",
+    "threshold": 0,
+    "entrance": 0,
+    "door": 1,
+    "description": "flat_auto"
+  },
+  {
+    "file": "sample_002_high_stairs_manual.jpg",
+    "threshold": 2,
+    "entrance": 2,
+    "door": 0,
+    "description": "high_stairs_manual"
+  },
+  {
+    "file": "sample_008_flat_ramp_manual.jpg",
+    "threshold": 0,
+    "entrance": 1,
+    "door": 0,
+    "description": "flat_ramp_manual"
+  },
+  {
+    "file": "sample_012_low_ramp_auto.jpg",
+    "threshold": 1,
+    "entrance": 1,
+    "door": 1,
+    "description": "low_ramp_auto"
+  },
+  {
+    "file": "sample_032_high_stairs_auto.jpg",
+    "threshold": 2,
+    "entrance": 2,
+    "door": 1,
+    "description": "high_stairs_auto"
+  },
+  {
+    "file": "sample_043_flat_auto.jpg",
+    "threshold": 0,
+    "entrance": 0,
+    "door": 1,
+    "description": "flat_auto"
+  },
+  {
+    "file": "sample_026_low_ramp_auto.jpg",
+    "threshold": 1,
+    "entrance": 1,
+    "door": 1,
+    "description": "low_ramp_auto"
+  },
+  {
+    "file": "sample_001_flat_manual.jpg",
+    "threshold": 0,
+    "entrance": 0,
+    "door": 0,
+    "description": "flat_manual"
+  },
+  {
+    "file": "sample_036_low_flat_auto.jpg",
+    "threshold": 1,
+    "entrance": 0,
+    "door": 1,
+    "description": "low_flat_auto"
+  },
+  {
+    "file": "sample_021_low_ramp_manual.jpg",
+    "threshold": 1,
+    "entrance": 1,
+    "door": 0,
+    "description": "low_ramp_manual"
+  },
+  {
+    "file": "sample_007_flat_auto.jpg",
+    "threshold": 0,
+    "entrance": 0,
+    "door": 1,
+    "description": "flat_auto"
+  },
+  {
+    "file": "sample_031_flat_auto.jpg",
+    "threshold": 0,
+    "entrance": 0,
+    "door": 1,
+    "description": "flat_auto"
+  },
+  {
+    "file": "sample_042_low_ramp_auto.jpg",
+    "threshold": 1,
+    "entrance": 1,
+    "door": 1,
+    "description": "low_ramp_auto"
+  },
+  {
+    "file": "sample_020_flat_manual.jpg",
+    "threshold": 0,
+    "entrance": 0,
+    "door": 0,
+    "description": "flat_manual"
+  },
+  {
+    "file": "sample_033_high_stairs_auto.jpg",
+    "threshold": 2,
+    "entrance": 2,
+    "door": 1,
+    "description": "high_stairs_auto"
+  },
+  {
+    "file": "sample_046_high_stairs_manual.jpg",
+    "threshold": 2,
+    "entrance": 2,
+    "door": 0,
+    "description": "high_stairs_manual"
+  },
+  {
+    "file": "sample_049_flat_auto.jpg",
+    "threshold": 0,
+    "entrance": 0,
+    "door": 1,
+    "description": "flat_auto"
+  },
+  {
+    "file": "sample_047_flat_auto.jpg",
+    "threshold": 0,
+    "entrance": 0,
+    "door": 1,
+    "description": "flat_auto"
+  },
+  {
+    "file": "sample_037_flat_auto.jpg",
+    "threshold": 0,
+    "entrance": 0,
+    "door": 1,
+    "description": "flat_auto"
+  }
+]
